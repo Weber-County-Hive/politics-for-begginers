@@ -18,6 +18,21 @@ var HBX = {
       "name": "Learn: tools and explainers by category"
     },
     {
+      "callNumber": "PB 000.03",
+      "slug": "weber-hive-beginners-terms",
+      "name": "Words to know"
+    },
+    {
+      "callNumber": "PB 100.07",
+      "slug": "weber-hive-beginners-bill-starts",
+      "name": "Topic 7, part 1: How a bill gets started"
+    },
+    {
+      "callNumber": "PB 100.09",
+      "slug": "weber-hive-beginners-bill-becomes-law",
+      "name": "Topic 7, part 2: How a bill becomes law"
+    },
+    {
       "callNumber": "PB 100.01",
       "slug": "weber-hive-beginners-pac",
       "name": "Topic 1: What's a PAC?"
